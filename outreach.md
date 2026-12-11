@@ -17,7 +17,7 @@ On This Page you find:
 ---
 ## **I- Scientific fairs (14)**
 
-- **[jspyrene2026 : 7ème journée scientifique autour du cluster Pyrene et autres moyens de calcul, 8th October 2026, UPPA, Pau](https://jspyrene2026.sciencesconf.org/resource/listeparticipants?lang=fr)** (2026).
+- **[jspyrene2026 : 7ème journée scientifique autour du cluster Pyrene et autres moyens de calcul, 8th October, UPPA, Pau](https://jspyrene2026.sciencesconf.org/resource/listeparticipants?lang=fr)** (2026).
 This event brings together the UPPA scientific community to discuss a wide range of scientific topics and share experiences and insights on the use of computing clusters. 👉 [More information about the program](https://jspyrene2026.sciencesconf.org/program?lang=fr)
 
 - **[Mentorship Programme at ISME20 in Auckland, New Zealand](https://isme-microbes.org/public/conference/49/page/)** (2026).
