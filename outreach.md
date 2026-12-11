@@ -4,7 +4,7 @@ Commitment to public outreach is central in my career and therefore, I am always
 
 On This Page you find:
 
-- **[I- Scientific fairs (13)](https://github.com/zeinabourhane/zeinabourhane.github.io/blob/main/outreach.md#i--scientific-fairs-10)**
+- **[I- Scientific fairs (14)](https://github.com/zeinabourhane/zeinabourhane.github.io/blob/main/outreach.md#i--scientific-fairs-10)**
 
 - **[II- School visits (15 visits across 2 countries)](https://github.com/zeinabourhane/zeinabourhane.github.io/blob/main/outreach.md#ii--school-visits-13-visits-across-2-countries)**
 
@@ -15,9 +15,12 @@ On This Page you find:
 - **[V- Workshops (4)](https://github.com/zeinabourhane/zeinabourhane.github.io/blob/main/outreach.md#v--workshop-1)**
 
 ---
-## **I- Scientific fairs (12)**
+## **I- Scientific fairs (14)**
 
-- **[Mentorship Programme at ISME20 in Auckland, New Zealand](https://isme-microbes.org/public/conference/49/page/)** (2026).
+-**[jspyrene2026 : 7ème journée scientifique autour du cluster Pyrene et autres moyens de calcul, 8th October 2026, UPPA, Pau](https://jspyrene2026.sciencesconf.org/resource/listeparticipants?lang=fr)** (2026).
+This event brings together the UPPA scientific community to discuss a wide range of scientific topics and share experiences and insights on the use of computing clusters.
+
+-**[Mentorship Programme at ISME20 in Auckland, New Zealand](https://isme-microbes.org/public/conference/49/page/)** (2026).
 The ISME Early Career Scientist Committee (ECSC) has organized a mentorship programme that connects registered mentees and mentors, including students and early-career microbial ecologists, with established researchers. The programme provides practical guidance on effective mentoring and on building successful mentor–mentee relationships.
 
   <img src="/images/M1.jpeg" width="200"> <img src="/images/M2.jpeg" alt="Campus" width="200"> <img src="/images/M3.jpeg" width="300">
