@@ -21,7 +21,7 @@ I have consistently secured **competitive fellowships** and **project funding** 
 
 > **Project**: Metagenomic insights into microbial dynamics under redox conditions in a hypersaline wetland soil using Indicator of Redox in Soils (IRIS) films
 
-> **Collaborator**: Spanish National Research Council (CSIC), Zaragoza, Spain.
+> **Collaborator**: Spanish National Research Council (CSIC), Zaragoza, Spain
 
 > **Status**: CONCLUDED
 
@@ -29,11 +29,15 @@ I have consistently secured **competitive fellowships** and **project funding** 
   
 > **Project**: Elaboration of the First Microbial Study of the Environmental Quality of the Jabal Moussa Biosphere Reserve, in Lebanon
 
+> **Collaborator**: MAB-UNESCO 
+
 > **Status**: CONCLUDED
 
 - **2019**: **International Doctoral Mobility, [Energy and Environment Solutions (E2S)](https://e2s-uppa.eu/fr/index.html), UPPA**, France (5000 €)
 
 > **Project**: Adapt microgAMBI microbial Index for contaminated soils and sediments
+
+> **Collaborator**: [AZTI Marine Research Center](https://www.azti.es/en/), Biscay, Spain
 
 > **Status**: CONCLUDED
 
