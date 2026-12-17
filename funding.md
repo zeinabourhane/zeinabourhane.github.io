@@ -19,9 +19,11 @@ I have consistently secured **competitive fellowships** and **project funding** 
 
 - **2026**: **Research & Training Grant**, [Federation of European Microbiological Societies (FEMS)](https://fems-microbiology.org/about_fems/network-and-activities/grants/fems-research-grants/) (3000 €)
 
-> **Project**: Metagenomic insights into microbial dynamics under redox conditions in extreme thermal waters
+> **Project**: Metagenomic insights into microbial dynamics under redox conditions in a hypersaline wetland soil using Indicator of Redox in Soils (IRIS) films
 
-> **Status**: Spanish National Research Council (CSIC), Zaragoza, Spain.
+> **Collaborator**: Spanish National Research Council (CSIC), Zaragoza, Spain.
+
+> **Status**: CONCLUDED
 
 - **2021**: **[UNESCO MAB](https://www.unesco.org/en/articles/unescos-man-and-biosphere-programme-names-laureates-young-scientists-and-michel-batisse-awards-1) for young scientists program grant** (5000 $) 👉 [See here](https://www.unesco.org/en/articles/unescos-man-and-biosphere-programme-names-laureates-young-scientists-and-michel-batisse-awards-1)
   
